@@ -1,0 +1,8 @@
+Hulloes.
+
+In order to get the password needed to open your gift, you need to find a number.
+You get it by summing up the indices from each line that mark the position where the cumulative sum of digits first exceeds x.
+
+x is your age today. :)
+
+Have fun!
